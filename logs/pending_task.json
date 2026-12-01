@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "data_tracker",
+      "title": "Public Weather Observations",
+      "description": "Ingest JSON feed from https://api.open-meteo.com/v1/forecast",
+      "source": "open-data endpoint",
+      "status": "pending"
+    },
+    {
+      "id": "t2",
+      "type": "utility",
+      "title": "HTML to PDF converter",
+      "description": "Client-side utility to convert a page to PDF using jsPDF",
+      "source": "browser utility",
+      "status": "pending"
+    },
+    {
+      "id": "t3",
+      "type": "github_issue",
+      "title": "Parse approved-spec issues",
+      "description": "Search GitHub for issues labeled approved-spec",
+      "source": "github issues",
+      "status": "pending"
+    }
+  ]
+}

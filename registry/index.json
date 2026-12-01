@@ -1,0 +1,9 @@
+{
+  "id": "weather_tracker_001",
+  "type": "data_tracker",
+  "title": "Public Weather Observations",
+  "description": "Client-side weather data tracker ingesting Open-Meteo JSON feed.",
+  "path": "data/weather_tracker.json",
+  "status": "active",
+  "created_at": "2026-12-01T15:35:00Z"
+}
