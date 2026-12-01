@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f9f9f9;
+}
+h1 {
+  color: #2c3e50;
+}
+section {
+  margin-bottom: 30px;
+}
+pre {
+  background: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+  overflow-x: auto;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
